@@ -1,0 +1,11 @@
+.vscode
+# C++ compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*
+!*.*
+!*/
